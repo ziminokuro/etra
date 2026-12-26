@@ -1,0 +1,25 @@
+etra Android · 0.5.2
+英译中语言模型
+Helsinki-NLP / OPUS-MT en-zh · Jörg Tiedemann & Santhosh Thottingal, OPUS-MT — Building open translation services for the World (2020).
+https://huggingface.co/Helsinki-NLP/opus-mt-en-zh
+ONNX 模型由 onnx-community 转换，版本 4dc37afc。
+https://huggingface.co/onnx-community/opus-mt-en-zh
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+移动端调整了输出层量化、共享嵌入和分词数据格式。
+
+英汉词典
+ECDICT · Linwei · MIT
+https://github.com/skywind3000/ECDICT
+摘录部分词条，整理词形、音标与释义并分块压缩。
+
+截图识别
+PaddleOCR PP-OCRv4 / RapidOCR · Apache 2.0
+https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/RapidAI/RapidOCR
+文字检测与英文识别在设备本地执行。
+
+推理引擎
+Microsoft ONNX Runtime 1.22.0 · MIT
+https://github.com/microsoft/onnxruntime
+
+许可原文见上一页。
