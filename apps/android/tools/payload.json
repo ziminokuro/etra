@@ -1,0 +1,15 @@
+{
+  "assets/decoder.onnx": "3911dcccaf421749c2ac3de85b6a052a00cc9a711f74707e1dc00d7fbd9e67a1",
+  "assets/det.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+  "assets/dict.dat": "7972b001c3defa62c9233f5997f0298422aa8f245baec3798051eda5fe3013b8",
+  "assets/encoder.onnx": "6178dd97561e39b9a6fa2593120ec5673298a50426ff62005154033ea0efc3a4",
+  "assets/offset.dat": "e2a9baa89caa2ca598de4d857ab46f310649f5de801f174cd9e832035b1fc2c8",
+  "assets/pieces.dat": "1577d788dd9d5dd01b1ee74526f88225dcb0e1817ff8c7b9f8b36abd69e31205",
+  "assets/rec.onnx": "e8770c967605983d1570cdf5352041dfb68fa0c21664f49f47b155abd3e0e318",
+  "lib/arm64-v8a/libonnxruntime.so": "999ecfdb5b5a13e4097487773b6d71ce8a075408a237daab072e8f5e817bd78e",
+  "lib/arm64-v8a/libonnxruntime4j_jni.so": "5614bd018cca9031c4dbcfc2a3bece42fae52861a92ff09c4bd2491bd93ac758",
+  "lib/armeabi-v7a/libonnxruntime.so": "2ca20b18eecc56d066018b4c741dbeaeb2627187e1277b63682377ade6608b39",
+  "lib/armeabi-v7a/libonnxruntime4j_jni.so": "36be6827cac176340ff9d3bbd170699f6726ef4f7fb495c05598ef78da8951d1",
+  "lib/x86_64/libonnxruntime.so": "e3e67500ac56271802355bad3a46dcfcb90ce6392d9c4793b5a2c48da0d2a4e9",
+  "lib/x86_64/libonnxruntime4j_jni.so": "bc96f7f9245dbf66110dccab9394c9283188ce28c4ad6d8ba3dc1ded842b9324"
+}
