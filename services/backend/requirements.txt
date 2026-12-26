@@ -1,0 +1,15 @@
+fastapi>=0.115
+# 本地 API 使用原生 HTTP 解析器，无需开发时的文件监视和自动重载。
+uvicorn>=0.32
+httptools>=0.6
+# 依赖 faster_whisper.vad.get_vad_model 的缓存接口。
+faster-whisper==1.2.1
+# app.config.load_ctranslate2 延迟执行该版本的模型转换模块。
+ctranslate2==4.8.1
+huggingface-hub>=0.26
+python-multipart>=0.0.9
+sentencepiece>=0.2.0
+# 工作区内使用桌面端已有的 CUDA DLL。独立 GPU 部署见 requirements-gpu.txt。
+# 仅重新转换翻译模型时需要 requirements-convert.txt。
+# 冒烟脚本也直接使用 httpx
+httpx>=0.27

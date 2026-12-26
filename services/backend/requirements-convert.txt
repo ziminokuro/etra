@@ -1,0 +1,5 @@
+# 用于 scripts/download_models.py 的一次性 Marian → CTranslate2 转换。
+-r requirements.txt
+torch
+transformers==4.57.6
+sacremoses

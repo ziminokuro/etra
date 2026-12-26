@@ -1,0 +1,5 @@
+# Windows 独立部署，没有可复用的 CUDA 12 / cuDNN 9 时安装。
+-r requirements.txt
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9,<10
+nvidia-cuda-runtime-cu12
