@@ -1,0 +1,5 @@
+<resources>
+    <bool name="has_unlock_mode">false</bool>
+    <string name="unlock_info">解锁后显示 etra 悬浮球。单击框选时截取一帧，双击读取剪贴板文本，长按打开菜单。离线处理，不上传，不读取界面控件。智能划词需要单独启用。</string>
+    <string name="selection_info">可选功能，需配合 etra 悬浮球。开启后允许读取窗口内容。选区变化时读取所在控件的文字和位置，可能包含敏感内容。只临时保留选中文本，点击翻译才在本机处理。不会代替你操作，不上传或保存。可在此处关闭。</string>
+</resources>
