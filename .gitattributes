@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.ico binary
+# Keep the original notices and OCR vocabulary byte-for-byte.
+apps/android/assets/*.txt -text -whitespace
+apps/android/assets/sources.txt text eol=lf
+apps/android/assets/chars.txt binary

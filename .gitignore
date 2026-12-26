@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local settings, logs, credentials and certificates
+.env
+.env.*
+!.env.example
+.local/
+local.properties
+*.log
+*.err
+logs/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.pfx
+*.reg
+
+# User audio, transcripts and local model weights
+/apps/desktop/voice_refs/
+/apps/desktop/tts/
+*.wav
+*.ogg
+*.flac
+*.mp3
+*.m4a
+*.opus
+*.db
+*.sqlite*
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+*.spm
+*.gguf
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
